@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.product-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.product-section__heading {
+  font-size: 2.4rem;
+  border-bottom: 2px solid rgb(255, 151, 14);
+}
+.product-section__product-list {
+  display: flex;
+  gap: 1rem;
+}
+.product-section__more-button {
+  margin-top: 2rem;
+  padding: 1.2rem 2rem;
+  background-color: rgb(255, 151, 14);
+  color: white;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+.product-section__more-button:hover {
+  background-color: rgb(100%, 63.2941176471%, 14.9411764706%);
+}
+
+.product {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+}
+.product__image {
+  background-color: rgb(100%, 67.3725490196%, 24.3921568627%);
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.product__info {
+  padding: 1rem;
+}
+.product__name {
+  margin: 0.5rem 0 0 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+.product__short-description {
+  margin: 0.2rem 0 0 0;
+  color: #575757;
+}
+.product__price-list {
+  margin-top: 2rem;
+}
+.product__price {
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+.product__price--old {
+  margin-left: 0.2rem;
+  font-size: 1rem;
+  text-decoration: line-through;
+  color: red;
+}
+
+/*# sourceMappingURL=style.css.map */
